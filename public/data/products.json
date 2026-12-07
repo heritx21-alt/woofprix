@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 11:14:04",
+  "last_updated": "2026-12-07 12:27:37",
   "total_products": 212,
   "total_shops": 3,
   "products": [
@@ -15,11 +15,21 @@
       "brand": "Acana",
       "weight": "11kg",
       "productType": "",
-      "best_price": null,
-      "best_shop": "",
-      "image": "",
-      "description": "",
-      "prices": []
+      "best_price": 16.79,
+      "best_shop": "animalis",
+      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw2ced8b8c/media/mid/1/PM600001_M-1.jpg?sw=275&sh=275&sm=fit",
+      "description": "Acana- Croquettes Heritage Adult Small Breed pour Chien",
+      "prices": [
+        {
+          "shop": "animalis",
+          "price": 16.79,
+          "url": "https://www.animalis.com/acana-croquettes-heritage-adult-small-breed-pour-chien-PM600001_M.html",
+          "in_stock": true,
+          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw2ced8b8c/media/mid/1/PM600001_M-1.jpg?sw=275&sh=275&sm=fit",
+          "description": "Acana- Croquettes Heritage Adult Small Breed pour Chien",
+          "source": "scraped"
+        }
+      ]
     },
     {
       "name": "Acana Heritage Junior Chien 11kg",
@@ -2757,18 +2767,18 @@
       "brand": "Royal Canin",
       "weight": "4kg",
       "productType": "",
-      "best_price": 31.49,
+      "best_price": 9.19,
       "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwd6384ca2/media/mid/1/PM600389_M-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Royal Canin- Croquettes British Shorthair Adult pour Chat",
+      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwbd2cd95f/media/mid/1/PM602069_M-1.jpg?sw=275&sh=275&sm=fit",
+      "description": "Royal Canin- Croquettes BRITISH SHORTHAIR ADULT Pour Chat",
       "prices": [
         {
           "shop": "animalis",
-          "price": 31.49,
-          "url": "https://www.animalis.com/royal-canin-croquettes-british-shorthair-adult-pour-chat-PM600389_M.html",
+          "price": 9.19,
+          "url": "https://www.animalis.com/royal-canin-croquettes-british-shorthair-adult-pour-chat-PM602069_M.html",
           "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwd6384ca2/media/mid/1/PM600389_M-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Royal Canin- Croquettes British Shorthair Adult pour Chat",
+          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwbd2cd95f/media/mid/1/PM602069_M-1.jpg?sw=275&sh=275&sm=fit",
+          "description": "Royal Canin- Croquettes BRITISH SHORTHAIR ADULT Pour Chat",
           "source": "scraped"
         }
       ]
@@ -3269,21 +3279,11 @@
       "brand": "",
       "weight": "",
       "productType": "collier",
-      "best_price": 4.99,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw81361ff5/media/mid/1/3700602099323-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Animalis- Collier Antiparasitaire Noir pour Chat - 35cm",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 4.99,
-          "url": "https://www.animalis.com/animalis-collier-antiparasitaire-noir-pour-chat-35cm-827903_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw81361ff5/media/mid/1/3700602099323-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Animalis- Collier Antiparasitaire Noir pour Chat - 35cm",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Drontal Chat 1 comprime",
@@ -3361,11 +3361,21 @@
       "brand": "Frontline",
       "weight": "3x",
       "productType": "spot-on",
-      "best_price": null,
-      "best_shop": "",
-      "image": "",
-      "description": "",
-      "prices": []
+      "best_price": 15.48,
+      "best_shop": "animalis",
+      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw8f5881d3/media/mid/1/PM603527_M-1.jpg?sw=275&sh=275&sm=fit",
+      "description": "Frontline- Pipettes Antiparasitaires Traitement Prévention pour Chat",
+      "prices": [
+        {
+          "shop": "animalis",
+          "price": 15.48,
+          "url": "https://www.animalis.com/frontline-pipettes-antiparasitaires-traitement-prevention-pour-chat-PM603527_M.html",
+          "in_stock": true,
+          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw8f5881d3/media/mid/1/PM603527_M-1.jpg?sw=275&sh=275&sm=fit",
+          "description": "Frontline- Pipettes Antiparasitaires Traitement Prévention pour Chat",
+          "source": "scraped"
+        }
+      ]
     },
     {
       "name": "Frontline Spot On Chat 6 pipettes",
