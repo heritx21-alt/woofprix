@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 22:29:38",
+  "last_updated": "2026-12-16 13:57:43",
   "total_products": 212,
   "total_shops": 3,
   "products": [
@@ -15,21 +15,11 @@
       "brand": "Acana",
       "weight": "11kg",
       "productType": "",
-      "best_price": 18.99,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw2ced8b8c/media/mid/1/PM600001_M-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Acana- Croquettes Heritage Adult Small Breed pour Chien",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 18.99,
-          "url": "https://www.animalis.com/acana-croquettes-heritage-adult-small-breed-pour-chien-PM600001_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw2ced8b8c/media/mid/1/PM600001_M-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Acana- Croquettes Heritage Adult Small Breed pour Chien",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Acana Heritage Junior Chien 11kg",
@@ -405,14 +395,14 @@
       "brand": "Orijen",
       "weight": "13kg",
       "productType": "",
-      "best_price": 24.99,
+      "best_price": 26.89,
       "best_shop": "animalis",
       "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw9752e50e/media/mid/1/PM221924_M-1.jpg?sw=275&sh=275&sm=fit",
       "description": "Orijen- Croquettes Original pour Chien",
       "prices": [
         {
           "shop": "animalis",
-          "price": 24.99,
+          "price": 26.89,
           "url": "https://www.animalis.com/orijen-croquettes-original-pour-chien-PM221924_M.html",
           "in_stock": true,
           "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw9752e50e/media/mid/1/PM221924_M-1.jpg?sw=275&sh=275&sm=fit",
@@ -433,14 +423,14 @@
       "brand": "Orijen",
       "weight": "6kg",
       "productType": "",
-      "best_price": 24.99,
+      "best_price": 26.89,
       "best_shop": "animalis",
       "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw9752e50e/media/mid/1/PM221924_M-1.jpg?sw=275&sh=275&sm=fit",
       "description": "Orijen- Croquettes Original pour Chien",
       "prices": [
         {
           "shop": "animalis",
-          "price": 24.99,
+          "price": 26.89,
           "url": "https://www.animalis.com/orijen-croquettes-original-pour-chien-PM221924_M.html",
           "in_stock": true,
           "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw9752e50e/media/mid/1/PM221924_M-1.jpg?sw=275&sh=275&sm=fit",
@@ -461,21 +451,11 @@
       "brand": "Orijen",
       "weight": "13kg",
       "productType": "",
-      "best_price": 29.99,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw47c000f5/media/mid/1/PM221925_M-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Orijen- Croquettes Six Fish pour Chien",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 29.99,
-          "url": "https://www.animalis.com/orijen-croquettes-six-fish-pour-chien-PM221925_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw47c000f5/media/mid/1/PM221925_M-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Orijen- Croquettes Six Fish pour Chien",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Os en peau de buffle 15cm",
@@ -1427,14 +1407,14 @@
       "brand": "",
       "weight": "",
       "productType": "collier",
-      "best_price": 16.99,
+      "best_price": 13.99,
       "best_shop": "animalis",
       "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw89dc93f4/media/mid/1/PM600877_M-1.jpg?sw=275&sh=275&sm=fit",
       "description": "Canishield- Collier Anti-Puces Tiques pour Chien Grand",
       "prices": [
         {
           "shop": "animalis",
-          "price": 16.99,
+          "price": 13.99,
           "url": "https://www.animalis.com/canishield-collier-anti-puces-tiques-pour-chien-grand-PM600877_M.html",
           "in_stock": true,
           "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw89dc93f4/media/mid/1/PM600877_M-1.jpg?sw=275&sh=275&sm=fit",
@@ -1563,14 +1543,14 @@
       "brand": "Frontline",
       "weight": "3x",
       "productType": "spot-on",
-      "best_price": 17.38,
+      "best_price": 15.05,
       "best_shop": "animalis",
       "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwe27d45b6/media/mid/1/PM800302_M-1.jpg?sw=275&sh=275&sm=fit",
       "description": "Frontline- Pipettes Antiparasitaire Spot On x3 pour Chiens",
       "prices": [
         {
           "shop": "animalis",
-          "price": 17.38,
+          "price": 15.05,
           "url": "https://www.animalis.com/frontline-pipettes-antiparasitaire-spot-on-x3-pour-chiens-PM800302_M.html",
           "in_stock": true,
           "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwe27d45b6/media/mid/1/PM800302_M-1.jpg?sw=275&sh=275&sm=fit",
@@ -1591,21 +1571,11 @@
       "brand": "Frontline",
       "weight": "6x",
       "productType": "spot-on",
-      "best_price": 24.99,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw2da272fd/media/mid/1/PM800303_M-1.png?sw=275&sh=275&sm=fit",
-      "description": "Frontline- Pipettes Antiparasitaire Spot On x6 pour Chiens",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 24.99,
-          "url": "https://www.animalis.com/frontline-pipettes-antiparasitaire-spot-on-x6-pour-chiens-PM800303_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw2da272fd/media/mid/1/PM800303_M-1.png?sw=275&sh=275&sm=fit",
-          "description": "Frontline- Pipettes Antiparasitaire Spot On x6 pour Chiens",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Milbemax Chien 2 comprimes",
@@ -1845,14 +1815,14 @@
       "brand": "",
       "weight": "",
       "productType": "",
-      "best_price": 3.39,
+      "best_price": 3.22,
       "best_shop": "animalis",
       "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw93c13373/media/mid/1/8711231212842-1.jpg?sw=275&sh=275&sm=fit",
       "description": "Beaphar- Brosse à Dents pour Chien",
       "prices": [
         {
           "shop": "animalis",
-          "price": 3.39,
+          "price": 3.22,
           "url": "https://www.animalis.com/beaphar-brosse-a-dents-pour-chien-811542_M.html",
           "in_stock": true,
           "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw93c13373/media/mid/1/8711231212842-1.jpg?sw=275&sh=275&sm=fit",
@@ -2145,21 +2115,11 @@
       "brand": "Flexi",
       "weight": "8m",
       "productType": "",
-      "best_price": 37.49,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwa6a3efc9/media/mid/1/4000498034606_1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Flexi- Laisse Enrouleur XTREME Sangle L pour Chiens - 8M",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 37.49,
-          "url": "https://www.animalis.com/flexi-laisse-enrouleur-xtreme-sangle-l-pour-chiens-8m-857364_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwa6a3efc9/media/mid/1/4000498034606_1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Flexi- Laisse Enrouleur XTREME Sangle L pour Chiens - 8M",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Laisse Flexi Extra M 5m",
@@ -2605,14 +2565,14 @@
       "brand": "Orijen",
       "weight": "5.4kg",
       "productType": "",
-      "best_price": 66.99,
+      "best_price": 68.99,
       "best_shop": "animalis",
       "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwe808616e/media/mid/1/0064992281540-1.jpg?sw=275&sh=275&sm=fit",
       "description": "Orijen- Croquettes Six Fish pour Chat - 5,4Kg",
       "prices": [
         {
           "shop": "animalis",
-          "price": 66.99,
+          "price": 68.99,
           "url": "https://www.animalis.com/orijen-croquettes-six-fish-pour-chat-5-4kg-838083_M.html",
           "in_stock": true,
           "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwe808616e/media/mid/1/0064992281540-1.jpg?sw=275&sh=275&sm=fit",
@@ -2759,18 +2719,18 @@
       "brand": "Royal Canin",
       "weight": "10kg",
       "productType": "",
-      "best_price": 9.59,
+      "best_price": 31.49,
       "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw8b0c2e71/media/mid/1/PM602071_M-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Royal Canin- Croquettes Kitten BRITISH SHORTHAIR pour Chaton",
+      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwd6384ca2/media/mid/1/PM600389_M-1.jpg?sw=275&sh=275&sm=fit",
+      "description": "Royal Canin- Croquettes British Shorthair Adult pour Chat",
       "prices": [
         {
           "shop": "animalis",
-          "price": 9.59,
-          "url": "https://www.animalis.com/royal-canin-croquettes-kitten-british-shorthair-pour-chaton-PM602071_M.html",
+          "price": 31.49,
+          "url": "https://www.animalis.com/royal-canin-croquettes-british-shorthair-adult-pour-chat-PM600389_M.html",
           "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw8b0c2e71/media/mid/1/PM602071_M-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Royal Canin- Croquettes Kitten BRITISH SHORTHAIR pour Chaton",
+          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dwd6384ca2/media/mid/1/PM600389_M-1.jpg?sw=275&sh=275&sm=fit",
+          "description": "Royal Canin- Croquettes British Shorthair Adult pour Chat",
           "source": "scraped"
         }
       ]
@@ -3299,21 +3259,11 @@
       "brand": "",
       "weight": "",
       "productType": "collier",
-      "best_price": 4.99,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw839fed50/media/mid/1/3700602099378-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Animalis- Collier Antiparasitaire Phosphorescent pour Chat - 35cm",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 4.99,
-          "url": "https://www.animalis.com/animalis-collier-antiparasitaire-phosphorescent-pour-chat-35cm-827908_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw839fed50/media/mid/1/3700602099378-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Animalis- Collier Antiparasitaire Phosphorescent pour Chat - 35cm",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Drontal Chat 1 comprime",
@@ -4069,21 +4019,11 @@
       "brand": "",
       "weight": "",
       "productType": "",
-      "best_price": 9.99,
-      "best_shop": "animalis",
-      "image": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw0bc3a11b/media/mid/1/8010690041780-1.jpg?sw=275&sh=275&sm=fit",
-      "description": "Ferplast- Mangeoire pour Petits Oiseaux",
-      "prices": [
-        {
-          "shop": "animalis",
-          "price": 9.99,
-          "url": "https://www.animalis.com/ferplast-mangeoire-pour-petits-oiseaux-36159_M.html",
-          "in_stock": true,
-          "image_url": "https://www.animalis.com/dw/image/v2/BKDP_PRD/on/demandware.static/-/Sites-animalis-master-catalog/default/dw0bc3a11b/media/mid/1/8010690041780-1.jpg?sw=275&sh=275&sm=fit",
-          "description": "Ferplast- Mangeoire pour Petits Oiseaux",
-          "source": "scraped"
-        }
-      ]
+      "best_price": null,
+      "best_shop": "",
+      "image": "",
+      "description": "",
+      "prices": []
     },
     {
       "name": "Melange graines oiseaux 2kg",
